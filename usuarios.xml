@@ -1,0 +1,11 @@
+<usuarios>
+    <usuario>
+        <nombre>Administrador</nombre>
+        <password>12345</password>
+    </usuario>
+
+    <usuario>
+        <nombre>ernesto</nombre>
+        <password>1234</password>
+    </usuario>
+</usuarios>
